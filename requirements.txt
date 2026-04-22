@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+yfinance
+scikit-learn
+prophet
+pmdarima
+tensorflow
+streamlit
+plotly
